@@ -293,4 +293,3 @@ The system is designed to achieve:
 - **Robustness**: Stable performance across different conditions
 - **Speed**: Fast prediction for competition deadlines
 
-Good luck with the PRC 2025 Challenge! 🚀✈️
