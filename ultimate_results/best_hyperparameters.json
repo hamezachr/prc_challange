@@ -1,0 +1,22 @@
+{
+  "xgb_weight": 0.21236203565420878,
+  "lgb_weight": 0.38521429192297485,
+  "cat_weight": 0.31959818254342154,
+  "rf_weight": 0.1397987726295555,
+  "lstm_weight": 0.1312037280884873,
+  "physics_weight": 0.13119890406724052,
+  "xgb_n_estimators": 152,
+  "xgb_max_depth": 9,
+  "xgb_lr": 0.18432335340553055,
+  "xgb_subsample": 0.8832290311184181,
+  "xgb_colsample": 0.608233797718321,
+  "lgb_n_estimators": 973,
+  "lgb_max_depth": 9,
+  "lgb_lr": 0.07157834209670008,
+  "lgb_subsample": 0.6727299868828402,
+  "lgb_colsample": 0.6733618039413735,
+  "lstm_hidden": 128,
+  "lstm_layers": 1,
+  "lstm_dropout": 0.34474115788895177,
+  "lstm_lr": 0.0014809892204552142
+}
